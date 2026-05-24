@@ -1,0 +1,51 @@
+/*
+ * Estilos compartidos por todos los componentes React.
+ * Importamos la tipografía Cinzel a través del propio PHP (link en el <head>),
+ * así no la cargamos dos veces.
+ */
+
+:root {
+  --color-fondo: #3a2e2a;
+  --color-acento: #ffd700;
+  --color-boton: #6b4226;
+  --color-boton-hover: #52301e;
+  --color-error: #ff4d4d;
+  --color-texto: #f5f5f5;
+  --color-borde: #888;
+}
+
+.dnd-component {
+  font-family: "Open Sans", sans-serif;
+  color: var(--color-texto);
+}
+
+.dnd-component h2,
+.dnd-component h3 {
+  font-family: "Cinzel", serif;
+  color: var(--color-acento);
+}
+
+.dnd-component button {
+  background-color: var(--color-boton);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: bold;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+.dnd-component button:hover:not(:disabled) {
+  background-color: var(--color-boton-hover);
+}
+
+.dnd-component button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.dnd-component button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

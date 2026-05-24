@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>D&D - Dev Sandbox</title>
+  </head>
+  <body>
+    <noscript>Necesitas habilitar JavaScript para ver esta página.</noscript>
+    <!--
+      Este index.html solo se usa cuando ejecutamos `npm start` para desarrollar
+      los componentes en aislado. En producción, el bundle se carga desde los
+      archivos PHP (pagina4.php y resultado.php), así que aquí simulamos los
+      contenedores que tendría el PHP en runtime.
+    -->
+    <div
+      id="skill-selector-root"
+      data-skills='["Acrobacias","Atletismo","Conocimiento arcano","Intimidación","Persuasión","Sigilo","Supervivencia","Percepción","Historia","Medicina"]'
+      data-min="4"
+      data-max="8"
+    ></div>
+
+    <hr style="margin: 40px 0; border-color: #6b4226;" />
+
+    <div
+      id="character-card-root"
+      data-name="Aragorn"
+      data-race="Humano"
+      data-class="Guerrero"
+      data-weapon="Espada"
+      data-image="../imagenesDYD/Humano.jpg"
+      data-attributes='{"Fuerza":15,"Destreza":12,"Constitución":14,"Inteligencia":10,"Sabiduría":11,"Carisma":13}'
+      data-skills='{"Atletismo":4,"Persuasión":3,"Percepción":5,"Historia":2}'
+    ></div>
+  </body>
+</html>

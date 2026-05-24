@@ -1,0 +1,109 @@
+.skill-selector {
+  background-color: var(--color-fondo);
+  border-radius: 15px;
+  padding: 25px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.skill-selector__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 1.05em;
+}
+
+.skill-selector__counter {
+  font-family: "Cinzel", serif;
+  font-size: 1.4em;
+  color: var(--color-acento);
+  font-weight: bold;
+}
+
+.skill-selector__counter[data-status="warn"] {
+  color: #e6b800;
+}
+
+.skill-selector__counter[data-status="error"] {
+  color: var(--color-error);
+}
+
+.skill-selector__status[data-status="warn"] {
+  color: #e6b800;
+}
+
+.skill-selector__status[data-status="error"] {
+  color: var(--color-error);
+}
+
+.skill-selector__status[data-status="ok"] {
+  color: #8fdc97;
+}
+
+.skill-selector__progress {
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.skill-selector__progress-fill {
+  height: 100%;
+  background-color: var(--color-acento);
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.skill-selector__progress-fill[data-status="warn"] {
+  background-color: #e6b800;
+}
+
+.skill-selector__progress-fill[data-status="error"] {
+  background-color: var(--color-error);
+}
+
+.skill-selector__list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.skill-selector__item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+  user-select: none;
+}
+
+.skill-selector__item:hover {
+  background-color: rgba(255, 215, 0, 0.08);
+}
+
+.skill-selector__item[data-checked="true"] {
+  background-color: rgba(255, 215, 0, 0.15);
+  border-color: var(--color-acento);
+}
+
+.skill-selector__item[data-blocked="true"] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.skill-selector__item input {
+  margin-right: 10px;
+  accent-color: var(--color-acento);
+}
+
+@media (max-width: 600px) {
+  .skill-selector__list {
+    grid-template-columns: 1fr;
+  }
+}
